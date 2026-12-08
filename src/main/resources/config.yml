@@ -1,0 +1,19 @@
+# Blocks that act as elevators.
+elevator-blocks:
+  - IRON_BLOCK
+
+# Minimum and maximum vertical distance (in blocks) to search for the next elevator.
+min-distance: 2
+max-distance: 64
+
+# Cooldown between elevator uses in milliseconds.
+cooldown-ms: 400
+
+# Play a sound effect when teleporting.
+play-sound: true
+
+# If true, players can only teleport between elevator blocks of the same material.
+require-same-block-type: true
+
+# Worlds where elevators are disabled.
+disabled-worlds: []

@@ -1,0 +1,19 @@
+name: ElevatorBlock
+version: '${version}'
+main: io.github.hsdhdxhhx.elevatorblock.ElevatorBlockPlugin
+api-version: '1.21'
+description: Simple vertical elevator blocks triggered by jumping and sneaking.
+
+commands:
+  elevatorblock:
+    description: Manage ElevatorBlock configuration.
+    usage: /elevatorblock reload
+    permission: elevatorblock.admin
+
+permissions:
+  elevatorblock.use:
+    description: Allows using elevator blocks.
+    default: true
+  elevatorblock.admin:
+    description: Allows reloading ElevatorBlock configuration.
+    default: op
